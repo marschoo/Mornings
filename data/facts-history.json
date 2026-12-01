@@ -472,5 +472,13 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Kol_Yisrael_in_Arabic",
     "imageUrl": null,
     "offline": false
+  },
+  {
+    "date": "2026-12-01",
+    "text": "On this day in 1955: Rosa Parks was arrested for refusing to give up her seat on a public bus to a white man in Montgomery, Alabama, United States, sparking the Montgomery bus boycott.",
+    "source": "Wikipedia — On This Day",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rosa_Parks",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/330px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "offline": false
   }
 ]
