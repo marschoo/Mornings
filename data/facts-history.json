@@ -528,5 +528,13 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/All_Morgen_ist_ganz_frisch_und_neu",
     "imageUrl": null,
     "offline": false
+  },
+  {
+    "date": "2026-12-09",
+    "text": "On this day in 1822: In a memoir read to the French Academy of Sciences, Augustin-Jean Fresnel coined the terms linear, circular, and elliptical polarization, and reported a direct refraction experiment verifying his theory that optical rotation is a form of birefringence.",
+    "source": "Wikipedia — On This Day",
+    "sourceUrl": "https://en.wikipedia.org/wiki/French_Academy_of_Sciences",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Colbert_Presenting_the_Members_of_the_Royal_Academy_of_Sciences_to_Louis_XIV_in_1667.PNG/330px-Colbert_Presenting_the_Members_of_the_Royal_Academy_of_Sciences_to_Louis_XIV_in_1667.PNG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "offline": false
   }
 ]
