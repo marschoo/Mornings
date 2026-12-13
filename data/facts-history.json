@@ -560,5 +560,13 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Delhi_Durbar",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Delhi_Durbar%2C_1911.jpg/330px-Delhi_Durbar%2C_1911.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "offline": false
+  },
+  {
+    "date": "2026-12-13",
+    "text": "Did you know that a monument to a poet was installed on a repurposed industrial chimney?",
+    "source": "Wikipedia — Did You Know",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Mujer_chimenea",
+    "imageUrl": null,
+    "offline": false
   }
 ]
