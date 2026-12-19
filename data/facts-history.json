@@ -600,5 +600,13 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/World_War_II",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg/330px-Bundesarchiv_Bild_101I-646-5188-17%2C_Flugzeuge_Junkers_Ju_87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "offline": false
+  },
+  {
+    "date": "2026-12-19",
+    "text": "Did you know that Charles J. Beerstecher (pictured), one of the first three members of the California Railroad Commission, was a socialist?",
+    "source": "Wikipedia — Did You Know",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Charles_J._Beerstecher",
+    "imageUrl": null,
+    "offline": false
   }
 ]
