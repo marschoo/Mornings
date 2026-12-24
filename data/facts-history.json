@@ -640,5 +640,13 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Gender_bias_in_voice_technology",
     "imageUrl": null,
     "offline": false
+  },
+  {
+    "date": "2026-12-24",
+    "text": "As of 2023, global life expectancy at birth stands at 73.2.",
+    "source": "Our World in Data",
+    "sourceUrl": "https://ourworldindata.org/grapher/life-expectancy",
+    "imageUrl": null,
+    "offline": false
   }
 ]
