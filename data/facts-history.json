@@ -648,5 +648,13 @@
     "sourceUrl": "https://ourworldindata.org/grapher/life-expectancy",
     "imageUrl": null,
     "offline": false
+  },
+  {
+    "date": "2026-12-25",
+    "text": "Did you know that Cliff Richard's recent UK number-one album Only Number Ones comprises covers of eleven UK number-one singles and \"White Christmas\"?",
+    "source": "Wikipedia — Did You Know",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Only_Number_Ones",
+    "imageUrl": null,
+    "offline": false
   }
 ]
