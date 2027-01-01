@@ -704,5 +704,13 @@
     "sourceUrl": "https://en.wikipedia.org/wiki/Mike_Cobb",
     "imageUrl": null,
     "offline": false
+  },
+  {
+    "date": "2027-01-01",
+    "text": "Did you know that Brett Ratcliffe named three beetle species after the dragons of Daenerys Targaryen?",
+    "source": "Wikipedia — Did You Know",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Brett_Ratcliffe",
+    "imageUrl": null,
+    "offline": false
   }
 ]
